@@ -1,0 +1,6 @@
+Improved bypass for Windows 11 OOBE:
+
+1. Shift-F10
+2. start ms-cxh:localonly
+
+Only required on Home and Pro editions.
